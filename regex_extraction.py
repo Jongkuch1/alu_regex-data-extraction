@@ -3,7 +3,7 @@ import re
 # Sample text to test the regex patterns
 sample_text = """
 Here are some sample data:
-- Email: j.anyar@alustudent.com, test.user+regex@example.com
+- Email: name@example.com, test.user+regex@example.com
 - URL: https://github.com/Jongkuch1/alu_regex-data-extraction
 - Phone numbers: +250 (0) 794411361, +211 (0) 929621876, + 254 (0) 711225041
 - Time: 14:30, 2:30 PM
